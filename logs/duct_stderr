@@ -1,0 +1,85 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-19 12:39:34,386 [    INFO] Validating 52 files
+2026-12-19 12:39:50,293 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:39:50,331 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:39:50,736 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:39:50,889 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:39:51,769 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:39:53,743 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:39:54,262 [    INFO] [1/52] jGCaMP8f/jGCaMP8f_ANM478410_cell01.nwb: 5 issues
+2026-12-19 12:39:54,263 [    INFO] [2/52] jGCaMP8f/jGCaMP8f_ANM478349_cell03.nwb: 5 issues
+2026-12-19 12:39:54,420 [    INFO] [3/52] jGCaMP8f/jGCaMP8f_ANM478342_cell01.nwb: 5 issues
+2026-12-19 12:39:54,631 [    INFO] [4/52] jGCaMP8f/jGCaMP8f_ANM478342_cell04.nwb: 5 issues
+2026-12-19 12:39:55,981 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:39:56,496 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:39:57,115 [    INFO] [5/52] jGCaMP8f/jGCaMP8f_ANM478410_cell05.nwb: 6 issues
+2026-12-19 12:40:00,939 [    INFO] [6/52] jGCaMP8f/jGCaMP8f_ANM471994_cell05.nwb: 8 issues
+2026-12-19 12:40:03,374 [    INFO] [7/52] jGCaMP8f/jGCaMP8f_ANM478407_cell02.nwb: 5 issues
+2026-12-19 12:40:06,108 [    INFO] [8/52] jGCaMP8f/jGCaMP8f_ANM478348_cell01.nwb: 9 issues
+2026-12-19 12:40:06,543 [    INFO] [9/52] jGCaMP8f/jGCaMP8f_ANM471994_cell03.nwb: 4 issues
+2026-12-19 12:40:07,770 [    INFO] [10/52] jGCaMP8f/jGCaMP8f_ANM478349_cell02.nwb: 9 issues
+2026-12-19 12:40:14,023 [    INFO] [11/52] jGCaMP8f/jGCaMP8f_ANM478411_cell05.nwb: 4 issues
+2026-12-19 12:40:15,798 [    INFO] [12/52] jGCaMP8f/jGCaMP8f_ANM471994_cell04.nwb: 5 issues
+2026-12-19 12:40:15,929 [    INFO] [13/52] jGCaMP8f/jGCaMP8f_ANM478407_cell03.nwb: 5 issues
+2026-12-19 12:40:16,282 [    INFO] [14/52] jGCaMP8f/jGCaMP8f_ANM478407_cell04.nwb: 5 issues
+2026-12-19 12:40:16,877 [    INFO] [15/52] jGCaMP8f/jGCaMP8f_ANM478342_cell03.nwb: 5 issues
+2026-12-19 12:40:17,133 [    INFO] [16/52] jGCaMP8f/jGCaMP8f_ANM478410_cell04.nwb: 5 issues
+2026-12-19 12:40:23,734 [    INFO] [17/52] jGCaMP8f/jGCaMP8f_ANM471993_cell01.nwb: 8 issues
+2026-12-19 12:40:29,322 [    INFO] [18/52] jGCaMP8f/jGCaMP8f_ANM471994_cell01.nwb: 8 issues
+2026-12-19 12:40:35,509 [    INFO] [19/52] jGCaMP8f/jGCaMP8f_ANM478407_cell01.nwb: 11 issues
+2026-12-19 12:40:44,361 [    INFO] [20/52] jGCaMP8f/jGCaMP8f_ANM478407_cell06.nwb: 5 issues
+2026-12-19 12:40:45,209 [    INFO] [21/52] jGCaMP8f/jGCaMP8f_ANM471994_cell02.nwb: 6 issues
+2026-12-19 12:40:48,823 [    INFO] [22/52] jGCaMP8f/jGCaMP8f_ANM478407_cell07.nwb: 5 issues
+2026-12-19 12:40:50,371 [    INFO] [23/52] jGCaMP8f/jGCaMP8f_ANM478410_cell03.nwb: 7 issues
+2026-12-19 12:40:50,965 [    INFO] [24/52] jGCaMP8f/jGCaMP8f_ANM478411_cell04.nwb: 7 issues
+2026-12-19 12:40:52,889 [    INFO] [25/52] jGCaMP8f/jGCaMP8f_ANM478410_cell06.nwb: 5 issues
+2026-12-19 12:40:54,425 [    INFO] [26/52] jGCaMP8f/jGCaMP8f_ANM471993_cell02.nwb: 9 issues
+2026-12-19 12:40:58,688 [    INFO] [27/52] jGCaMP8f/jGCaMP8f_ANM478349_cell06.nwb: 5 issues
+2026-12-19 12:41:00,893 [    INFO] [28/52] jGCaMP8f/jGCaMP8f_ANM478407_cell05.nwb: 4 issues
+2026-12-19 12:41:01,325 [    INFO] [29/52] jGCaMP8f/jGCaMP8f_ANM471993_cell03.nwb: 12 issues
+2026-12-19 12:41:10,479 [    INFO] [30/52] jGCaMP8f/jGCaMP8f_ANM478349_cell07.nwb: 13 issues
+2026-12-19 12:41:11,240 [    INFO] [31/52] jGCaMP8f/jGCaMP8f_ANM478349_cell01.nwb: 9 issues
+2026-12-19 12:41:13,503 [    INFO] [32/52] jGCaMP8f/jGCaMP8f_ANM478411_cell02.nwb: 8 issues
+2026-12-19 12:41:16,183 [    INFO] [33/52] jGCaMP8f/jGCaMP8f_ANM471994_cell08.nwb: 4 issues
+2026-12-19 12:41:16,570 [    INFO] [34/52] jGCaMP8f/jGCaMP8f_ANM471994_cell06.nwb: 4 issues
+2026-12-19 12:41:18,952 [    INFO] [35/52] jGCaMP8f/jGCaMP8f_ANM478349_cell05.nwb: 5 issues
+2026-12-19 12:41:20,069 [    INFO] [36/52] jGCaMP8f/jGCaMP8f_ANM471994_cell07.nwb: 11 issues
+2026-12-19 12:41:22,875 [    INFO] [37/52] jGCaMP8f/jGCaMP8f_ANM478411_cell06.nwb: 6 issues
+2026-12-19 12:41:26,109 [    INFO] [38/52] jGCaMP8m/jGCaMP8m_ANM472180_cell05.nwb: 4 issues
+2026-12-19 12:41:26,336 [    INFO] [39/52] jGCaMP8f/jGCaMP8f_ANM478349_cell04.nwb: 7 issues
+2026-12-19 12:41:28,065 [    INFO] [40/52] jGCaMP8m/jGCaMP8m_ANM472179_cell05.nwb: 5 issues
+2026-12-19 12:41:32,249 [    INFO] [41/52] jGCaMP8f/jGCaMP8f_ANM478411_cell03.nwb: 8 issues
+2026-12-19 12:41:34,476 [    INFO] [42/52] jGCaMP8m/jGCaMP8m_ANM472179_cell02.nwb: 7 issues
+2026-12-19 12:41:39,883 [    INFO] [43/52] jGCaMP8f/jGCaMP8f_ANM478411_cell01.nwb: 11 issues
+2026-12-19 12:41:48,804 [    INFO] [44/52] jGCaMP8m/jGCaMP8m_ANM479115_cell07.nwb: 5 issues
+2026-12-19 12:41:51,950 [    INFO] [45/52] jGCaMP8m/jGCaMP8m_ANM472179_cell01.nwb: 6 issues
+2026-12-19 12:41:56,068 [    INFO] [46/52] jGCaMP8m/jGCaMP8m_ANM472179_cell04.nwb: 7 issues
+2026-12-19 12:41:57,442 [    INFO] [47/52] jGCaMP8m/jGCaMP8m_ANM472180_cell02.nwb: 8 issues
+2026-12-19 12:41:59,713 [    INFO] [48/52] jGCaMP8m/jGCaMP8m_ANM472180_cell04.nwb: 9 issues
+2026-12-19 12:42:04,442 [    INFO] [49/52] jGCaMP8m/jGCaMP8m_ANM472180_cell01.nwb: 10 issues
+2026-12-19 12:42:05,527 [    INFO] [50/52] jGCaMP8m/jGCaMP8m_ANM472179_cell03.nwb: 10 issues
+2026-12-19 12:42:07,696 [    INFO] [51/52] jGCaMP8m/jGCaMP8m_ANM472180_cell06.nwb: 11 issues
+2026-12-19 12:42:10,558 [    INFO] [52/52] jGCaMP8m/jGCaMP8m_ANM472180_cell03.nwb: 9 issues
+2026-12-19 12:42:11,795 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 411
+By severity:
+  ERROR: 104
+  WARNING: 255
+  INFO: 52
+By validator:
+  nwbinspector: 255
+  dandi: 156
+By standard:
+  N/A: 255
+  DANDI-LAYOUT: 156
+2026-12-19 12:42:11,796 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.19-12.39.31Z-4085.log
+2026-12-19 12:42:12,572 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.19-12.42.12Z-17155.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
